@@ -1,0 +1,3 @@
+- **Postman** : to comsume the api befor using react.
+- **VSCode** : A Code editor
+- **Swagger** : A tool that helps to document the API
